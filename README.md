@@ -4,11 +4,6 @@
        width="100%" alt="Rishav Ranjan - AI/ML Engineer"/>
 </p>
 
-<p align="center">
-  <strong>AI/ML Engineer</strong>
-  <br/>
-  Building agentic AI, LLM applications, machine learning solutions, and multimodal systems.
-</p>
 
 ---
 
