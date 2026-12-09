@@ -33,14 +33,33 @@
 
 ---
 
-### Let's Connect
+---
 
-| Professional Network | Get in Touch |
-|---|---|
-| [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishav_Ranjan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishav-ranjan) | [![Gmail](https://img.shields.io/badge/Gmail-rishavranjan808%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rishavranjan808@gmail.com) |
-| **GitHub** | **Portfolio** |
-| [![GitHub](https://img.shields.io/badge/GitHub-rishavranjan808-181717?style=flat&logo=github&logoColor=white)](https://github.com/rishavranjan808) | [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=flat&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL) |
+<h2 align="center">🌐 CONNECT WITH ME</h2>
 
+<p align="center">
+  <i>Building intelligent systems. Exploring new technologies. Creating what's next.</i>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/rishav-ranjan">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:rishavranjan808@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/rishavranjan808">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <code>OPEN TO COLLABORATIONS</code> &nbsp; <code>AI/ML PROJECTS</code> &nbsp; <code>GENAI OPPORTUNITIES</code>
+</p>
+
+---
 
 
 ---
