@@ -74,6 +74,4 @@
 
 
 
-path = Path("/mnt/data/README.md")
-path.write_text(content, encoding="utf-8")
-print(f"Created: {path} ({path.stat().st_size} bytes)")
+
