@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rishavranjan808/rishavranjan808/main/assets/cyberpunk-banner.png"
+  <img src="assets/Neon AI Architect Overlooking the Future.png"
        width="100%" alt="Rishav Ranjan - AI/ML Engineer"/>
 </p>
 
