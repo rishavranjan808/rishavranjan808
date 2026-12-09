@@ -49,7 +49,7 @@
 ---
 
 
----
+
 
 ### GitHub Statistics
 
@@ -57,10 +57,6 @@
   <img src="https://komarev.com/ghpvc/?username=rishavranjan808&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rishavranjan808&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"
-       alt="GitHub Trophies"/>
-</p>
 <p align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=rishavranjan808&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rishavranjan808&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
