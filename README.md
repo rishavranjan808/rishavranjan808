@@ -48,12 +48,31 @@
 </p>
 
 
+
 ---
 
+### GitHub Statistics
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rishavranjan808&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=rishavranjan808&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
-"""
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=rishavranjan808&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies"/>
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=rishavranjan808&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rishavranjan808&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=rishavranjan808&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+
 
 path = Path("/mnt/data/README.md")
 path.write_text(content, encoding="utf-8")
