@@ -1,7 +1,7 @@
 
-
 <p align="center">
-  <img src="https://chatgpt.com/s/m_6b19d6f8020c8191b9b5bffcdf51c352" width="100%" alt="Rishav Ranjan - AI/ML Engineer"/>
+  <img src="https://raw.githubusercontent.com/rishavranjan808/rishavranjan808/main/assets/cyberpunk-banner.png"
+       width="100%" alt="Rishav Ranjan - AI/ML Engineer"/>
 </p>
 
 <p align="center">
