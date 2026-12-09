@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rishav Ranjan</h1>
 <h3 align="center">AI/ML Engineer Building agentic AI, LLM inference systems, and multimodal models speech, vision, memory.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rishavranjan80&label=Profile%20views&color=0e75b6&style=flat" alt="rishavranjan80" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=rishavranjan808&label=Profile%20views&color=0e75b6&style=flat" alt="rishavranjan80" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rishavranjan80" alt="rishavranjan80" /></a> </p>
 
