@@ -2,9 +2,11 @@ from pathlib import Path
 
 content = """# Rishav Ranjan
 
-**AI/ML Engineer**
-
-Building agentic AI, LLM applications, machine learning solutions, and multimodal systems.
+<p align="center">
+  <strong>AI/ML Engineer</strong>
+  <br/>
+  Building agentic AI, LLM applications, machine learning solutions, and multimodal systems.
+</p>
 
 ---
 
