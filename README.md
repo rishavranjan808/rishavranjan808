@@ -31,12 +31,23 @@ Building agentic AI, LLM applications, machine learning solutions, and multimoda
 
 ---
 
+
+---
+
 ### Let's Connect
 
-Open to AI/ML Engineering and GenAI opportunities, collaborations, and interesting projects.
+| Professional Network | Get in Touch |
+|---|---|
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishav_Ranjan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishav-ranjan) | [![Gmail](https://img.shields.io/badge/Gmail-rishavranjan808%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rishavranjan808@gmail.com) |
+| **GitHub** | **Portfolio** |
+| [![GitHub](https://img.shields.io/badge/GitHub-rishavranjan808-181717?style=flat&logo=github&logoColor=white)](https://github.com/rishavranjan808) | [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=flat&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL) |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishav_Ranjan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishav-ranjan)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rishavranjan808@gmail.com)
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rishavranjan808&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
 
 ---
 
