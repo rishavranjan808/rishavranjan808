@@ -1,6 +1,8 @@
-from pathlib import Path
 
-content = """# Rishav Ranjan
+
+<p align="center">
+  <img src="https://chatgpt.com/s/m_6b19d6f8020c8191b9b5bffcdf51c352" width="100%" alt="Rishav Ranjan - AI/ML Engineer"/>
+</p>
 
 <p align="center">
   <strong>AI/ML Engineer</strong>
