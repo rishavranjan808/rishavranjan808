@@ -51,12 +51,9 @@
 
 
 
-### GitHub Statistics
+### Contribution Activity
 
-[![Profile Views](https://komarev.com/ghpvc/?username=rishavranjan808&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge)](https://github.com/rishavranjan808)
+[![Rishav's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rishavranjan808&theme=tokyo-night&hide_border=true&area=true)](https://github.com/rishavranjan808)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rishavranjan808&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/rishavranjan808)
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rishavranjan808&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/rishavranjan808)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=rishavranjan808&theme=tokyonight&hide_border=true)](https://github.com/rishavranjan808)
+---
 
