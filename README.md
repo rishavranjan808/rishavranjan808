@@ -53,18 +53,10 @@
 
 ### GitHub Statistics
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rishavranjan808&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=rishavranjan808&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge)](https://github.com/rishavranjan808)
 
-<p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=rishavranjan808&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rishavranjan808&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-</p>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rishavranjan808&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/rishavranjan808)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rishavranjan808&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/rishavranjan808)
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=rishavranjan808&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
+[![GitHub Streak](https://streak-stats.demolab.com?user=rishavranjan808&theme=tokyonight&hide_border=true)](https://github.com/rishavranjan808)
 
