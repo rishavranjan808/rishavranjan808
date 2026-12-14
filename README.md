@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/Neon AI Architect Overlooking the Future.png"
-       width="100%" alt="Rishav Ranjan - AI/ML Engineer"/>
+       width="100%" alt="Rishav Ranjan - AI  Engineer"/>
 </p>
 
 
